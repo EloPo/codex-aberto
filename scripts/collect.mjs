@@ -6,11 +6,13 @@
 //   data/catalog.json   – todos os itens (livros, apostilas, documentos)
 //   data/areas.json     – áreas, números de chamada, ramificações e contagens
 //   data/colecoes.json  – outras bibliotecas/meta-listas de referência
+//   data/artigos.json   – artigos de acesso aberto em destaque, por área (OpenAlex)
 //
 // Uso:
 //   node scripts/collect.mjs                 # baixa as fontes do GitHub
 //   node scripts/collect.mjs --local <dir>   # usa um clone local do free-programming-books
 //   node scripts/collect.mjs --openalex      # também importa livros e relatórios de acesso aberto do OpenAlex
+//   node scripts/collect.mjs --sem-artigos   # não atualiza os artigos em destaque
 //
 // Requer Node.js 18+ (fetch nativo). Sem dependências externas.
 
@@ -20,6 +22,7 @@ import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { AREAS, classificar, limparCabecalho } from './taxonomy.mjs';
+import { BUSCA_POR_AREA, urlDestaques, obraParaItem, escolherDestaques } from '../assets/js/openalex.js';
 
 const RAIZ = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SAIDA = path.join(RAIZ, 'data');
@@ -256,6 +259,27 @@ async function coletarOpenAlex() {
   return itens;
 }
 
+// ---------------------------------------------------------------- Artigos em destaque por área (OpenAlex)
+// Os artigos abertos mais citados de cada área ficam num arquivo estático: a página de artigos
+// abre rápido, sem 13 consultas por visita, e funciona mesmo quando o OpenAlex está fora do ar.
+async function coletarDestaquesArtigos() {
+  const opcoes = { mailto: process.env.OPENALEX_MAILTO || '', apiKey: process.env.OPENALEX_API_KEY || '' };
+  const areas = {};
+  for (const id of Object.keys(BUSCA_POR_AREA)) {
+    try {
+      let dados;
+      try { dados = JSON.parse(await baixar(urlDestaques(id, opcoes))); }
+      catch { dados = JSON.parse(await baixar(urlDestaques(id, { ...opcoes, semCampo: true }))); }
+      areas[id] = escolherDestaques((dados.results || []).map((w) => obraParaItem(w, id)), 12)
+        .map((i) => Object.fromEntries(Object.entries(i).filter(([, v]) => v !== null && v !== undefined && v !== '')));
+      console.log(`  ✓ artigos · ${id.padEnd(30)} ${String(areas[id].length).padStart(5)} itens`);
+    } catch (e) {
+      console.warn(`  ✗ artigos · ${id}: ${e.message}`);
+    }
+  }
+  return areas;
+}
+
 // ---------------------------------------------------------------- Itens enviados pela comunidade
 async function lerManuais() {
   const arq = path.join(SAIDA, 'manual.json');
@@ -328,6 +352,15 @@ async function main() {
   await writeFile(path.join(SAIDA, 'catalog.json'), JSON.stringify({ meta, itens: catalogo }));
   await writeFile(path.join(SAIDA, 'areas.json'), JSON.stringify({ meta: { ...meta, origens: undefined }, areas }, null, 2));
   await writeFile(path.join(SAIDA, 'colecoes.json'), JSON.stringify(colecoes, null, 2));
+
+  if (!args.includes('--sem-artigos')) {
+    const destaques = await coletarDestaquesArtigos();
+    if (Object.keys(destaques).length) {
+      await writeFile(path.join(SAIDA, 'artigos.json'), JSON.stringify({ geradoEm: new Date().toISOString(), fonte: 'OpenAlex (CC0)', areas: destaques }));
+    } else {
+      console.warn('  ⚠ Nenhum artigo coletado; data/artigos.json não foi alterado.');
+    }
+  }
 
   console.log(`\n📖 ${catalogo.length} itens catalogados em ${areas.filter((a) => a.total).length} áreas.`);
   for (const a of areas) console.log(`   ${a.cdd.padEnd(7)} ${a.nome.padEnd(40)} ${a.total}`);

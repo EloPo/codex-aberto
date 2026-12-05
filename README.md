@@ -3,7 +3,9 @@
 Biblioteca digital **open source** de tecnologia. Reúne em um só lugar livros, apostilas, artigos científicos, dossiês e teses **gratuitos e legais**, organizados por área e ramificação, para ler online ou baixar.
 
 - **Acervo**: mais de 4.600 livros gratuitos em dezenas de idiomas (incluindo ~190 em português), classificados em 13 áreas com número de chamada inspirado na CDD (Dewey).
-- **Hemeroteca**: busca ao vivo em artigos científicos, relatórios técnicos (dossiês), teses, preprints e livros acadêmicos de acesso aberto via [OpenAlex](https://openalex.org).
+- **Hemeroteca**: os artigos de acesso aberto mais citados de cada área em destaque, e busca ao vivo em artigos científicos, relatórios técnicos (dossiês), teses, preprints e livros acadêmicos via [OpenAlex](https://openalex.org).
+- **Arara de destaques**: livros pendurados mostram a lombada e giram para a capa ao passar o mouse (ou deslizar o dedo).
+- **Capas tipográficas** geradas em CSS para cada obra, com cor e modelo estáveis (o acervo não tem imagens).
 - **Leitor embutido** para PDFs, botão de download e link para a fonte original.
 - **Minha estante**: favoritos salvos no navegador.
 - Filtros por área, ramificação, idioma, formato e itens que pedem cadastro. Todo filtro vira URL compartilhável.
@@ -34,7 +36,7 @@ As regras de classificação ficam em [`scripts/taxonomy.mjs`](scripts/taxonomy.
 Requer Node.js 18 ou superior.
 
 ```bash
-npm run coletar     # baixa as fontes e gera data/catalog.json, data/areas.json e data/colecoes.json
+npm run coletar     # baixa as fontes e gera data/catalog.json, data/areas.json, data/colecoes.json e data/artigos.json
 npm start           # serve o site em http://localhost:3000
 ```
 
@@ -58,15 +60,17 @@ Se o repositório for privado, o GitHub Pages exige um plano pago. Netlify, Verc
 
 ```
 index.html                 página única (acervo, hemeroteca, estante, sobre)
-assets/css/style.css       estilos (paleta cereja sobre branco)
+assets/css/style.css       estilos (visual editorial preto e branco, capas geradas em CSS)
 assets/js/app.js           lógica do site
 assets/js/config.js        configurações (OpenAlex, paginação)
+assets/js/openalex.js      consultas ao OpenAlex, usadas pelo site e pelo coletor
 scripts/collect.mjs        coletor do acervo
 scripts/taxonomy.mjs       áreas, números de chamada e regras de classificação
 scripts/serve.mjs          servidor local sem dependências
 data/catalog.json          acervo gerado
 data/areas.json            áreas e ramificações com contagens
 data/colecoes.json         outras bibliotecas abertas de referência
+data/artigos.json          artigos em destaque por área (gerado pelo coletor)
 data/manual.json           obras adicionadas pela comunidade
 ```
 

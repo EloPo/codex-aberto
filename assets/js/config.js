@@ -4,6 +4,7 @@ export const CONFIG = {
   catalogo: 'data/catalog.json',
   areas: 'data/areas.json',
   colecoes: 'data/colecoes.json',
+  artigos: 'data/artigos.json', // artigos em destaque por área; se faltar, o site consulta o OpenAlex ao vivo
 
   // OpenAlex: um e-mail de contato coloca suas consultas no "polite pool" (mais estável).
   // Uma chave de API (gratuita em openalex.org) aumenta o limite diário. Ambos são opcionais.
