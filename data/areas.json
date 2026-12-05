@@ -1,12 +1,17 @@
 {
   "meta": {
-    "geradoEm": "2026-10-30T23:07:36.880Z",
-    "total": 4681,
+    "geradoEm": "2026-11-30T19:25:03.446Z",
+    "total": 5102,
     "fontes": [
       {
         "nome": "free-programming-books (EbookFoundation)",
         "url": "https://github.com/EbookFoundation/free-programming-books",
         "licenca": "CC BY 4.0"
+      },
+      {
+        "nome": "OpenAlex",
+        "url": "https://openalex.org",
+        "licenca": "CC0"
       }
     ]
   },
@@ -16,18 +21,19 @@
       "nome": "Inteligência Artificial & Dados",
       "cdd": "006.3",
       "descricao": "IA, aprendizado de máquina, ciência de dados, visão computacional, PLN e engenharia de prompts.",
-      "total": 202,
+      "total": 306,
       "tipos": {
-        "livro": 202
+        "livro": 270,
+        "dossie": 36
       },
       "ramos": [
         {
-          "nome": "Machine Learning",
-          "total": 66
+          "nome": "Artificial Intelligence",
+          "total": 115
         },
         {
-          "nome": "Artificial Intelligence",
-          "total": 34
+          "nome": "Machine Learning",
+          "total": 67
         },
         {
           "nome": "Data Science",
@@ -38,8 +44,16 @@
           "total": 15
         },
         {
+          "nome": "Computer Vision and Pattern Recognition",
+          "total": 15
+        },
+        {
           "nome": "R",
           "total": 12
+        },
+        {
+          "nome": "Computer Vision",
+          "total": 7
         },
         {
           "nome": "Prompt Engineering",
@@ -50,8 +64,8 @@
           "total": 6
         },
         {
-          "nome": "Computer Vision",
-          "total": 6
+          "nome": "Information Systems",
+          "total": 4
         },
         {
           "nome": "Spark",
@@ -86,6 +100,10 @@
           "total": 2
         },
         {
+          "nome": "Signal Processing",
+          "total": 1
+        },
+        {
           "nome": "Ada",
           "total": 1
         },
@@ -114,6 +132,10 @@
           "total": 1
         },
         {
+          "nome": "Computational Theory and Mathematics",
+          "total": 1
+        },
+        {
           "nome": "Pandas Python",
           "total": 1
         },
@@ -128,14 +150,27 @@
       "nome": "Segurança & Privacidade",
       "cdd": "005.8",
       "descricao": "Segurança da informação, criptografia, pentest, engenharia reversa e privacidade.",
-      "total": 43,
+      "total": 111,
       "tipos": {
-        "livro": 43
+        "dossie": 61,
+        "livro": 50
       },
       "ramos": [
         {
+          "nome": "Information Systems",
+          "total": 31
+        },
+        {
           "nome": "Security & Privacy",
-          "total": 26
+          "total": 27
+        },
+        {
+          "nome": "Computer Networks and Communications",
+          "total": 19
+        },
+        {
+          "nome": "Hardware and Architecture",
+          "total": 17
         },
         {
           "nome": "Reverse Engineering",
@@ -192,9 +227,10 @@
       "nome": "Fronteiras: Quântica & Blockchain",
       "cdd": "006.9",
       "descricao": "Computação quântica, blockchain, criptoativos e contratos inteligentes.",
-      "total": 26,
+      "total": 27,
       "tipos": {
-        "livro": 26
+        "livro": 26,
+        "dossie": 1
       },
       "ramos": [
         {
@@ -214,6 +250,10 @@
           "total": 2
         },
         {
+          "nome": "Information Systems",
+          "total": 1
+        },
+        {
           "nome": "Q#",
           "total": 1
         }
@@ -224,9 +264,9 @@
       "nome": "Bancos de Dados",
       "cdd": "005.74",
       "descricao": "Modelagem, SQL, NoSQL e sistemas gerenciadores de bancos de dados.",
-      "total": 188,
+      "total": 190,
       "tipos": {
-        "livro": 188
+        "livro": 190
       },
       "ramos": [
         {
@@ -246,11 +286,11 @@
           "total": 19
         },
         {
-          "nome": "MySQL",
-          "total": 14
+          "nome": "Database",
+          "total": 15
         },
         {
-          "nome": "Database",
+          "nome": "MySQL",
           "total": 14
         },
         {
@@ -330,6 +370,10 @@
           "total": 1
         },
         {
+          "nome": "Information Systems",
+          "total": 1
+        },
+        {
           "nome": "DB & DBMS",
           "total": 1
         },
@@ -344,14 +388,15 @@
       "nome": "Nuvem, DevOps & Ferramentas",
       "cdd": "004.67",
       "descricao": "Computação em nuvem, contêineres, CI/CD, controle de versão e automação.",
-      "total": 178,
+      "total": 182,
       "tipos": {
-        "livro": 178
+        "livro": 179,
+        "dossie": 3
       },
       "ramos": [
         {
           "nome": "Git",
-          "total": 45
+          "total": 46
         },
         {
           "nome": "Version Control Systems",
@@ -387,6 +432,10 @@
         },
         {
           "nome": "CMake",
+          "total": 3
+        },
+        {
+          "nome": "Information Systems",
           "total": 3
         },
         {
@@ -436,14 +485,19 @@
       "nome": "Redes & Internet",
       "cdd": "004.6",
       "descricao": "Protocolos, TCP/IP, redes de computadores, sistemas distribuídos e serviços web.",
-      "total": 30,
+      "total": 92,
       "tipos": {
-        "livro": 30
+        "dossie": 54,
+        "livro": 38
       },
       "ramos": [
         {
+          "nome": "Computer Networks and Communications",
+          "total": 60
+        },
+        {
           "nome": "Networking",
-          "total": 24
+          "total": 25
         },
         {
           "nome": "GraphQL",
@@ -452,6 +506,10 @@
         {
           "nome": "Web Services",
           "total": 2
+        },
+        {
+          "nome": "Artificial Intelligence",
+          "total": 1
         }
       ]
     },
@@ -460,9 +518,10 @@
       "nome": "Web & Mobile",
       "cdd": "006.76",
       "descricao": "Front-end, back-end web, frameworks JavaScript, Android, iOS e desempenho web.",
-      "total": 890,
+      "total": 903,
       "tipos": {
-        "livro": 890
+        "livro": 894,
+        "dossie": 9
       },
       "ramos": [
         {
@@ -491,7 +550,7 @@
         },
         {
           "nome": "Android",
-          "total": 34
+          "total": 33
         },
         {
           "nome": "AngularJS",
@@ -578,6 +637,10 @@
           "total": 7
         },
         {
+          "nome": "Information Systems",
+          "total": 7
+        },
+        {
           "nome": "Ember.js",
           "total": 6
         },
@@ -604,6 +667,10 @@
         {
           "nome": "Web Development",
           "total": 5
+        },
+        {
+          "nome": "Artificial Intelligence",
+          "total": 4
         },
         {
           "nome": "Web Performance",
@@ -666,11 +733,19 @@
           "total": 2
         },
         {
+          "nome": "Computer Vision and Pattern Recognition",
+          "total": 2
+        },
+        {
           "nome": "Springboot",
           "total": 2
         },
         {
           "nome": "Hydrogen",
+          "total": 1
+        },
+        {
+          "nome": "Computer Science Applications",
           "total": 1
         },
         {
@@ -748,9 +823,10 @@
       "nome": "Jogos & Computação Gráfica",
       "cdd": "794.8",
       "descricao": "Desenvolvimento de jogos, renderização, OpenGL, Vulkan, interfaces gráficas e multimídia.",
-      "total": 83,
+      "total": 91,
       "tipos": {
-        "livro": 83
+        "livro": 90,
+        "dossie": 1
       },
       "ramos": [
         {
@@ -767,6 +843,10 @@
         },
         {
           "nome": "Graphical User Interfaces",
+          "total": 7
+        },
+        {
+          "nome": "Computer Graphics and Computer-Aided Design",
           "total": 7
         },
         {
@@ -787,6 +867,10 @@
         },
         {
           "nome": "Java",
+          "total": 1
+        },
+        {
+          "nome": "Signal Processing",
           "total": 1
         },
         {
@@ -844,14 +928,15 @@
       "nome": "Hardware, Embarcados & IoT",
       "cdd": "621.39",
       "descricao": "Sistemas embarcados, microcontroladores, Arduino, Raspberry Pi, FPGA e Internet das Coisas.",
-      "total": 50,
+      "total": 62,
       "tipos": {
-        "livro": 50
+        "livro": 57,
+        "dossie": 5
       },
       "ramos": [
         {
           "nome": "Arduino",
-          "total": 17
+          "total": 16
         },
         {
           "nome": "Raspberry Pi",
@@ -860,6 +945,14 @@
         {
           "nome": "Embedded Systems",
           "total": 6
+        },
+        {
+          "nome": "Hardware and Architecture",
+          "total": 5
+        },
+        {
+          "nome": "Artificial Intelligence",
+          "total": 4
         },
         {
           "nome": "VHDL",
@@ -874,7 +967,15 @@
           "total": 2
         },
         {
+          "nome": "Computer Vision and Pattern Recognition",
+          "total": 2
+        },
+        {
           "nome": "C++",
+          "total": 2
+        },
+        {
+          "nome": "Computer Networks and Communications",
           "total": 2
         },
         {
@@ -908,14 +1009,15 @@
       "nome": "Sistemas Operacionais & Arquitetura",
       "cdd": "004.2",
       "descricao": "Sistemas operacionais, Linux/Unix, arquitetura de computadores, compiladores, programação paralela e de baixo nível.",
-      "total": 281,
+      "total": 287,
       "tipos": {
-        "livro": 281
+        "livro": 286,
+        "dossie": 1
       },
       "ramos": [
         {
           "nome": "Linux",
-          "total": 80
+          "total": 82
         },
         {
           "nome": "Bash",
@@ -930,16 +1032,16 @@
           "total": 22
         },
         {
+          "nome": "Operating Systems",
+          "total": 21
+        },
+        {
           "nome": "Assembly Language",
           "total": 19
         },
         {
-          "nome": "Operating Systems",
-          "total": 19
-        },
-        {
           "nome": "Compiler Design",
-          "total": 15
+          "total": 16
         },
         {
           "nome": "Assembly",
@@ -1002,6 +1104,10 @@
           "total": 2
         },
         {
+          "nome": "Hardware and Architecture",
+          "total": 1
+        },
+        {
           "nome": "Windows 8",
           "total": 1
         },
@@ -1016,18 +1122,23 @@
       "nome": "Engenharia & Arquitetura de Software",
       "cdd": "005.1",
       "descricao": "Arquitetura, padrões de projeto, métodos ágeis, testes, carreira, licenças e ecossistema open source.",
-      "total": 111,
+      "total": 126,
       "tipos": {
-        "livro": 111
+        "livro": 122,
+        "dossie": 4
       },
       "ramos": [
         {
           "nome": "Software Architecture",
-          "total": 49
+          "total": 48
         },
         {
           "nome": "Open Source Ecosystem",
           "total": 23
+        },
+        {
+          "nome": "Information Systems",
+          "total": 12
         },
         {
           "nome": "Professional Development",
@@ -1043,6 +1154,10 @@
         },
         {
           "nome": "Metodologias de Desenvolvimento de Software",
+          "total": 4
+        },
+        {
+          "nome": "Software",
           "total": 4
         },
         {
@@ -1084,9 +1199,10 @@
       "nome": "Fundamentos & Teoria da Computação",
       "cdd": "004.01",
       "descricao": "Algoritmos, estruturas de dados, teoria da computação, matemática e programação competitiva.",
-      "total": 261,
+      "total": 354,
       "tipos": {
-        "livro": 261
+        "livro": 331,
+        "dossie": 23
       },
       "ramos": [
         {
@@ -1094,8 +1210,12 @@
           "total": 87
         },
         {
+          "nome": "Computational Theory and Mathematics",
+          "total": 49
+        },
+        {
           "nome": "Algorithms & Data Structures",
-          "total": 43
+          "total": 44
         },
         {
           "nome": "Algebra",
@@ -1106,8 +1226,20 @@
           "total": 17
         },
         {
+          "nome": "Artificial Intelligence",
+          "total": 16
+        },
+        {
           "nome": "Computer Science",
           "total": 15
+        },
+        {
+          "nome": "Software",
+          "total": 14
+        },
+        {
+          "nome": "Computer Science Applications",
+          "total": 13
         },
         {
           "nome": "Theoretical Computer Science",
@@ -1188,14 +1320,15 @@
       "nome": "Programação & Linguagens",
       "cdd": "005.13",
       "descricao": "Linguagens de programação, paradigmas, orientação a objetos e programação em geral.",
-      "total": 2338,
+      "total": 2371,
       "tipos": {
-        "livro": 2338
+        "livro": 2369,
+        "dossie": 2
       },
       "ramos": [
         {
           "nome": "Python",
-          "total": 283
+          "total": 288
         },
         {
           "nome": "Java",
@@ -1211,7 +1344,7 @@
         },
         {
           "nome": "PHP",
-          "total": 82
+          "total": 83
         },
         {
           "nome": "Misc",
@@ -1231,11 +1364,11 @@
         },
         {
           "nome": "C#",
-          "total": 57
+          "total": 56
         },
         {
           "nome": "Rust",
-          "total": 51
+          "total": 52
         },
         {
           "nome": "Perl",
@@ -1330,10 +1463,6 @@
           "total": 13
         },
         {
-          "nome": "0 - Language Agnostic",
-          "total": 12
-        },
-        {
           "nome": "Julia",
           "total": 12
         },
@@ -1358,12 +1487,24 @@
           "total": 11
         },
         {
+          "nome": "0 - Language Agnostic",
+          "total": 11
+        },
+        {
           "nome": "Standard ML",
           "total": 11
         },
         {
           "nome": ".NET",
           "total": 10
+        },
+        {
+          "nome": "Information Systems",
+          "total": 10
+        },
+        {
+          "nome": "Signal Processing",
+          "total": 9
         },
         {
           "nome": "COBOL",
@@ -1394,6 +1535,10 @@
           "total": 8
         },
         {
+          "nome": "Misceláneos",
+          "total": 7
+        },
+        {
           "nome": "Forth",
           "total": 7
         },
@@ -1407,10 +1552,6 @@
         },
         {
           "nome": "組み込みシステム",
-          "total": 6
-        },
-        {
-          "nome": "Misceláneos",
           "total": 6
         },
         {
@@ -1466,6 +1607,10 @@
           "total": 5
         },
         {
+          "nome": "Human-Computer Interaction",
+          "total": 5
+        },
+        {
           "nome": "Haxe",
           "total": 5
         },
@@ -1483,6 +1628,10 @@
         },
         {
           "nome": "Processing",
+          "total": 5
+        },
+        {
+          "nome": "其它",
           "total": 5
         },
         {
@@ -1562,10 +1711,6 @@
           "total": 4
         },
         {
-          "nome": "其它",
-          "total": 4
-        },
-        {
           "nome": "ソフトウェア品質",
           "total": 4
         },
@@ -1627,6 +1772,10 @@
         },
         {
           "nome": "Racket",
+          "total": 3
+        },
+        {
+          "nome": "Работа с сетью",
           "total": 3
         },
         {
@@ -1699,6 +1848,10 @@
         },
         {
           "nome": "AutoHotkey",
+          "total": 2
+        },
+        {
+          "nome": "Sistemi",
           "total": 2
         },
         {
@@ -1783,10 +1936,6 @@
         },
         {
           "nome": "Octave",
-          "total": 2
-        },
-        {
-          "nome": "Работа с сетью",
           "total": 2
         },
         {
@@ -2023,10 +2172,6 @@
         },
         {
           "nome": "Gremlin",
-          "total": 1
-        },
-        {
-          "nome": "Sistemi",
           "total": 1
         },
         {
