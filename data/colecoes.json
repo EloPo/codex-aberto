@@ -1,55 +1,5 @@
 [
   {
-    "titulo": "Galileo Computing - openbook",
-    "url": "https://www.rheinwerk-verlag.de/openbook",
-    "descricao": ""
-  },
-  {
-    "titulo": "Aprender Python",
-    "url": "https://wiki.python.org.ar/aprendiendopython/",
-    "descricao": "Python Argentina"
-  },
-  {
-    "titulo": "Apuntes Completos de Desarrollo Web",
-    "url": "http://jorgesanchez.net",
-    "descricao": "Jorge Sánchez"
-  },
-  {
-    "titulo": "Asombroso DDD: Una lista curada de recursos sobre Domain Driven Design",
-    "url": "https://github.com/ddd-espanol/asombroso-ddd",
-    "descricao": ""
-  },
-  {
-    "titulo": "Desarrollo de Aplicaciones Web - Temario Completo",
-    "url": "https://github.com/statickidz/TemarioDAW#temario-daw",
-    "descricao": "José Luis Comesaña (GitHub)"
-  },
-  {
-    "titulo": "Desarrollo de Aplicaciones Web y Sistemas Microinformáticos y Redes",
-    "url": "https://javiergarciaescobedo.es",
-    "descricao": "Javier García Escobedo"
-  },
-  {
-    "titulo": "Gitbook - Libros útiles en español",
-    "url": "https://github.com/rosepac/gitbook-biblioteca-impresionante-en-espanol#gitbook---gu%C3%ADas-creadas-en-gitbook-en-espa%C3%B1ol",
-    "descricao": "Pablo Alvarez Corredera (GitHub)"
-  },
-  {
-    "titulo": "Múltiples Cursos y Enlaces de Tecnología Informática",
-    "url": "http://elvex.ugr.es",
-    "descricao": "Fernando Berzal Galiano"
-  },
-  {
-    "titulo": "OpenLibra - Biblioteca recopilatorio de libros libres",
-    "url": "https://openlibra.com/es/collection",
-    "descricao": ""
-  },
-  {
-    "titulo": "Universidad Nacional Autónoma de México - Plan (2016)",
-    "url": "http://fcasua.contad.unam.mx/apuntes/interiores/plan2016_1.php",
-    "descricao": ""
-  },
-  {
     "titulo": "Atariarchives.org",
     "url": "https://www.atariarchives.org",
     "descricao": "Atariarchives.org makes books, information, and software for Atari and other classic computers available on the Web."
@@ -203,6 +153,56 @@
     "titulo": "Visualgo: Algorithm and Data Structure Visualization",
     "url": "https://visualgo.net",
     "descricao": "Visualise data structures and algorithms through animation"
+  },
+  {
+    "titulo": "Aprender Python",
+    "url": "https://wiki.python.org.ar/aprendiendopython/",
+    "descricao": "Python Argentina"
+  },
+  {
+    "titulo": "Apuntes Completos de Desarrollo Web",
+    "url": "http://jorgesanchez.net",
+    "descricao": "Jorge Sánchez"
+  },
+  {
+    "titulo": "Asombroso DDD: Una lista curada de recursos sobre Domain Driven Design",
+    "url": "https://github.com/ddd-espanol/asombroso-ddd",
+    "descricao": ""
+  },
+  {
+    "titulo": "Desarrollo de Aplicaciones Web - Temario Completo",
+    "url": "https://github.com/statickidz/TemarioDAW#temario-daw",
+    "descricao": "José Luis Comesaña (GitHub)"
+  },
+  {
+    "titulo": "Desarrollo de Aplicaciones Web y Sistemas Microinformáticos y Redes",
+    "url": "https://javiergarciaescobedo.es",
+    "descricao": "Javier García Escobedo"
+  },
+  {
+    "titulo": "Gitbook - Libros útiles en español",
+    "url": "https://github.com/rosepac/gitbook-biblioteca-impresionante-en-espanol#gitbook---gu%C3%ADas-creadas-en-gitbook-en-espa%C3%B1ol",
+    "descricao": "Pablo Alvarez Corredera (GitHub)"
+  },
+  {
+    "titulo": "Múltiples Cursos y Enlaces de Tecnología Informática",
+    "url": "http://elvex.ugr.es",
+    "descricao": "Fernando Berzal Galiano"
+  },
+  {
+    "titulo": "OpenLibra - Biblioteca recopilatorio de libros libres",
+    "url": "https://openlibra.com/es/collection",
+    "descricao": ""
+  },
+  {
+    "titulo": "Universidad Nacional Autónoma de México - Plan (2016)",
+    "url": "http://fcasua.contad.unam.mx/apuntes/interiores/plan2016_1.php",
+    "descricao": ""
+  },
+  {
+    "titulo": "Galileo Computing - openbook",
+    "url": "https://www.rheinwerk-verlag.de/openbook",
+    "descricao": ""
   },
   {
     "titulo": "Books - Telugu",
