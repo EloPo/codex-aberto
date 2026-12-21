@@ -1,7 +1,7 @@
 {
   "meta": {
-    "geradoEm": "2026-12-15T01:59:35.810Z",
-    "total": 5092,
+    "geradoEm": "2026-12-21T15:39:35.902Z",
+    "total": 5095,
     "fontes": [
       {
         "nome": "free-programming-books (EbookFoundation)",
@@ -21,9 +21,9 @@
       "nome": "Inteligência Artificial & Dados",
       "cdd": "006.3",
       "descricao": "IA, aprendizado de máquina, ciência de dados, visão computacional, PLN e engenharia de prompts.",
-      "total": 309,
+      "total": 310,
       "tipos": {
-        "livro": 272,
+        "livro": 273,
         "dossie": 37
       },
       "ramos": [
@@ -33,7 +33,7 @@
         },
         {
           "nome": "Machine Learning",
-          "total": 67
+          "total": 68
         },
         {
           "nome": "Data Science",
@@ -146,15 +146,15 @@
       "nome": "Segurança & Privacidade",
       "cdd": "005.8",
       "descricao": "Segurança da informação, criptografia, pentest, engenharia reversa e privacidade.",
-      "total": 107,
+      "total": 110,
       "tipos": {
-        "dossie": 59,
+        "dossie": 62,
         "livro": 48
       },
       "ramos": [
         {
           "nome": "Information Systems",
-          "total": 29
+          "total": 30
         },
         {
           "nome": "Security & Privacy",
@@ -162,7 +162,7 @@
         },
         {
           "nome": "Computer Networks and Communications",
-          "total": 19
+          "total": 21
         },
         {
           "nome": "Hardware and Architecture",
@@ -260,9 +260,9 @@
       "nome": "Bancos de Dados",
       "cdd": "005.74",
       "descricao": "Modelagem, SQL, NoSQL e sistemas gerenciadores de bancos de dados.",
-      "total": 190,
+      "total": 189,
       "tipos": {
-        "livro": 190
+        "livro": 189
       },
       "ramos": [
         {
@@ -359,10 +359,6 @@
         },
         {
           "nome": "Neo4j",
-          "total": 1
-        },
-        {
-          "nome": "Information Systems",
           "total": 1
         },
         {
@@ -483,17 +479,17 @@
       "descricao": "Protocolos, TCP/IP, redes de computadores, sistemas distribuídos e serviços web.",
       "total": 90,
       "tipos": {
-        "dossie": 52,
-        "livro": 38
+        "dossie": 51,
+        "livro": 39
       },
       "ramos": [
         {
           "nome": "Computer Networks and Communications",
-          "total": 58
+          "total": 57
         },
         {
           "nome": "Networking",
-          "total": 25
+          "total": 26
         },
         {
           "nome": "GraphQL",
@@ -1119,8 +1115,8 @@
       "descricao": "Arquitetura, padrões de projeto, métodos ágeis, testes, carreira, licenças e ecossistema open source.",
       "total": 126,
       "tipos": {
-        "livro": 121,
-        "dossie": 5
+        "livro": 122,
+        "dossie": 4
       },
       "ramos": [
         {
@@ -1194,9 +1190,9 @@
       "nome": "Fundamentos & Teoria da Computação",
       "cdd": "004.01",
       "descricao": "Algoritmos, estruturas de dados, teoria da computação, matemática e programação competitiva.",
-      "total": 355,
+      "total": 354,
       "tipos": {
-        "dossie": 26,
+        "dossie": 25,
         "livro": 329
       },
       "ramos": [
@@ -1225,11 +1221,11 @@
           "total": 15
         },
         {
-          "nome": "Software",
-          "total": 15
+          "nome": "Artificial Intelligence",
+          "total": 14
         },
         {
-          "nome": "Artificial Intelligence",
+          "nome": "Software",
           "total": 14
         },
         {
@@ -1315,15 +1311,15 @@
       "nome": "Programação & Linguagens",
       "cdd": "005.13",
       "descricao": "Linguagens de programação, paradigmas, orientação a objetos e programação em geral.",
-      "total": 2367,
+      "total": 2368,
       "tipos": {
-        "livro": 2363,
+        "livro": 2364,
         "dossie": 4
       },
       "ramos": [
         {
           "nome": "Python",
-          "total": 287
+          "total": 288
         },
         {
           "nome": "Java",
